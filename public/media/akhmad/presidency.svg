@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Первый Президент Чеченской Республики">
+  <defs>
+    <linearGradient id="p-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a3a32"/>
+      <stop offset="100%" stop-color="#121816"/>
+    </linearGradient>
+    <linearGradient id="p-light" x1="0.3" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#e8b059" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#121816" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="p-suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c3430"/>
+      <stop offset="100%" stop-color="#161b18"/>
+    </linearGradient>
+    <linearGradient id="p-papakha" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3028"/>
+      <stop offset="100%" stop-color="#1a1612"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#p-bg)"/>
+  <rect width="800" height="1000" fill="url(#p-light)"/>
+  <ellipse cx="400" cy="920" rx="320" ry="80" fill="#000" opacity="0.25"/>
+  <path d="M220 920 C220 720 280 560 400 520 C520 560 580 720 580 920Z" fill="url(#p-suit)"/>
+  <path d="M280 920 L320 680 L480 680 L520 920Z" fill="#1a221e"/>
+  <rect x="360" y="640" width="80" height="60" rx="8" fill="#b37d38" opacity="0.85"/>
+  <circle cx="400" cy="420" r="130" fill="#3a3530"/>
+  <ellipse cx="400" cy="300" rx="150" ry="70" fill="url(#p-papakha)"/>
+  <ellipse cx="400" cy="280" rx="130" ry="45" fill="#2a2218"/>
+  <path d="M340 380 Q400 420 460 380" stroke="#2a2620" stroke-width="3" fill="none" opacity="0.5"/>
+  <rect x="0" y="880" width="800" height="120" fill="linear-gradient(0deg, rgba(232,176,89,0.12), transparent)" opacity="0.5"/>
+  <text x="400" y="960" text-anchor="middle" fill="#e8b059" font-family="Georgia, serif" font-size="28" opacity="0.7">2003–2004</text>
+</svg>

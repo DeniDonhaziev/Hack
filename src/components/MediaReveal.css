@@ -1,0 +1,121 @@
+.media-reveal {
+  position: relative;
+  width: 100%;
+}
+
+.media-reveal__frame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--bg-soft);
+}
+
+.media-reveal__photo,
+.media-reveal__video,
+.media-reveal__fallback,
+.media-reveal__sim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.media-reveal__photo {
+  opacity: 1;
+  transform: scale(1.02);
+  filter: contrast(1.03) saturate(1.04);
+  transition: opacity 0.9s ease, transform 1.2s ease, filter 0.9s ease;
+}
+
+.media-reveal.is-active .media-reveal__photo {
+  opacity: calc(1 - var(--reveal) * 0.85);
+  transform: scale(1.06);
+  filter: saturate(0.75) blur(calc(var(--reveal) * 2px));
+}
+
+.media-reveal__video {
+  opacity: calc(0.25 + var(--reveal) * 0.75);
+}
+
+.media-reveal__fallback {
+  display: grid;
+  place-content: end stretch;
+}
+
+.media-reveal__fallback > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.85) contrast(1.05);
+}
+
+.media-reveal__fallback-label {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.35rem;
+  padding: 1.25rem;
+  background: linear-gradient(0deg, rgba(18, 20, 16, 0.75), transparent);
+  color: rgba(244, 240, 232, 0.88);
+}
+
+.media-reveal__fallback-label span {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--paper);
+}
+
+.media-reveal__fallback-label small {
+  font-size: 0.72rem;
+  opacity: 0.65;
+  word-break: break-all;
+}
+
+.media-reveal__sim {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 60%, #4a7a62, #1a221e);
+  pointer-events: none;
+}
+
+.media-reveal__blade {
+  width: 12px;
+  height: 55%;
+  border-radius: 2px 2px 40% 40%;
+  background: linear-gradient(180deg, #e8d5a3, #8a7340 40%, #c9a227 70%, #5c4a22);
+  transform-origin: 50% 100%;
+  transform: rotate(calc(-18deg + var(--reveal) * 36deg)) scaleY(calc(0.55 + var(--reveal) * 0.45));
+  box-shadow: 0 0 24px rgba(201, 162, 39, 0.2);
+  transition: transform 0.15s linear;
+}
+
+.media-reveal__vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, transparent 55%, rgba(22, 27, 24, 0.35)),
+    radial-gradient(ellipse at center, transparent 50%, rgba(22, 27, 24, 0.2));
+}
+
+.media-reveal__ornament {
+  display: none;
+}
+
+.media-reveal__meter {
+  height: 3px;
+  margin-top: 0.75rem;
+  background: rgba(44, 52, 46, 0.12);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.media-reveal__meter span {
+  display: block;
+  height: 100%;
+  background: var(--ink);
+  transition: width 0.12s linear;
+}

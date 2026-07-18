@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Чеченский кинжал">
+  <defs>
+    <linearGradient id="k-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebe6dc"/>
+      <stop offset="100%" stop-color="#d1d5d8"/>
+    </linearGradient>
+    <linearGradient id="k-blade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8ecef"/>
+      <stop offset="50%" stop-color="#9aa4aa"/>
+      <stop offset="100%" stop-color="#6a7478"/>
+    </linearGradient>
+    <linearGradient id="k-sheath" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5c4a22"/>
+      <stop offset="100%" stop-color="#3a3020"/>
+    </linearGradient>
+    <linearGradient id="k-grip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8a7340"/>
+      <stop offset="100%" stop-color="#c9a227"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#k-bg)"/>
+  <ellipse cx="450" cy="620" rx="280" ry="40" fill="#000" opacity="0.08"/>
+  <g transform="translate(450 350) rotate(-25)">
+    <rect x="-28" y="-180" width="56" height="220" rx="8" fill="url(#k-sheath)"/>
+    <path d="M-20 -180 L20 -180 L28 -200 L-28 -200Z" fill="#b37d38"/>
+    <rect x="-8" y="-40" width="16" height="60" fill="url(#k-grip)"/>
+    <path d="M0 -40 L-14 20 L14 20Z" fill="#6a645c"/>
+    <path d="M0 -180 L-12 -40 L12 -40Z" fill="url(#k-blade)"/>
+    <line x1="0" y1="-170" x2="0" y2="-50" stroke="#fff" stroke-width="1.5" opacity="0.35"/>
+  </g>
+  <text x="450" y="660" text-anchor="middle" fill="#5a554e" font-family="Georgia, serif" font-size="22">Кинжал</text>
+</svg>

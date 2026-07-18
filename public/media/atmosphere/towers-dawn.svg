@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Вайнахские башни на рассвете">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a2840"/>
+      <stop offset="35%" stop-color="#4a6a8a"/>
+      <stop offset="55%" stop-color="#9ec4dc"/>
+      <stop offset="72%" stop-color="#e8b059"/>
+      <stop offset="88%" stop-color="#c48a40"/>
+      <stop offset="100%" stop-color="#5c4a22"/>
+    </linearGradient>
+    <linearGradient id="mountain-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d5260"/>
+      <stop offset="100%" stop-color="#243038"/>
+    </linearGradient>
+    <linearGradient id="mountain-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4b5d3b"/>
+      <stop offset="100%" stop-color="#1b2e1d"/>
+    </linearGradient>
+    <linearGradient id="tower-stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8a8078"/>
+      <stop offset="100%" stop-color="#5a554e"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d6"/>
+      <stop offset="40%" stop-color="#f0c070"/>
+      <stop offset="100%" stop-color="#e8b059" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1180" cy="340" r="120" fill="url(#sun)" opacity="0.85"/>
+  <ellipse cx="800" cy="820" rx="920" ry="180" fill="#1b2e1d" opacity="0.35"/>
+  <path d="M0 620 L200 480 L380 560 L520 420 L720 500 L900 380 L1100 460 L1280 340 L1500 420 L1600 380 L1600 900 L0 900Z" fill="url(#mountain-far)" opacity="0.75"/>
+  <path d="M0 680 L160 600 L320 660 L480 560 L640 620 L820 540 L980 600 L1140 520 L1320 580 L1480 500 L1600 560 L1600 900 L0 900Z" fill="url(#mountain-near)"/>
+  <g transform="translate(420 310)">
+    <rect x="0" y="120" width="140" height="280" fill="url(#tower-stone)"/>
+    <rect x="18" y="140" width="104" height="18" fill="#6a645c"/>
+    <rect x="18" y="175" width="104" height="18" fill="#6a645c"/>
+    <rect x="18" y="210" width="104" height="18" fill="#6a645c"/>
+    <rect x="18" y="245" width="104" height="18" fill="#6a645c"/>
+    <polygon points="70,0 155,120 0,120" fill="#7c766f"/>
+    <rect x="52" y="300" width="36" height="100" fill="#4a4540"/>
+  </g>
+  <g transform="translate(980 260)">
+    <rect x="0" y="150" width="180" height="340" fill="url(#tower-stone)"/>
+    <rect x="22" y="175" width="136" height="22" fill="#6a645c"/>
+    <rect x="22" y="220" width="136" height="22" fill="#6a645c"/>
+    <rect x="22" y="265" width="136" height="22" fill="#6a645c"/>
+    <rect x="22" y="310" width="136" height="22" fill="#6a645c"/>
+    <polygon points="90,0 200,150 0,150" fill="#7c766f"/>
+    <rect x="68" y="360" width="44" height="130" fill="#4a4540"/>
+  </g>
+  <g transform="translate(720 380)">
+    <rect x="0" y="80" width="100" height="200" fill="url(#tower-stone)" opacity="0.85"/>
+    <polygon points="50,0 110,80 0,80" fill="#7c766f" opacity="0.85"/>
+  </g>
+  <path d="M0 760 Q400 720 800 740 T1600 720 L1600 900 L0 900Z" fill="#24352e" opacity="0.6"/>
+  <rect y="780" width="1600" height="120" fill="#1b2e1d"/>
+</svg>

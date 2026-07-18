@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Папаха">
+  <defs>
+    <linearGradient id="pp-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebe6dc"/>
+      <stop offset="100%" stop-color="#c8c4bc"/>
+    </linearGradient>
+    <radialGradient id="pp-fur" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#4a4038"/>
+      <stop offset="70%" stop-color="#2a2218"/>
+      <stop offset="100%" stop-color="#1a1612"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#pp-bg)"/>
+  <ellipse cx="450" cy="620" rx="220" ry="35" fill="#000" opacity="0.08"/>
+  <ellipse cx="450" cy="340" rx="200" ry="90" fill="url(#pp-fur)"/>
+  <ellipse cx="450" cy="300" rx="170" ry="65" fill="#3a3028"/>
+  <ellipse cx="450" cy="280" rx="140" ry="45" fill="#2a2218"/>
+  <path d="M280 380 Q450 420 620 380" stroke="#1a1612" stroke-width="8" fill="none" opacity="0.3"/>
+  <text x="450" y="660" text-anchor="middle" fill="#5a554e" font-family="Georgia, serif" font-size="22">Папаха</text>
+</svg>

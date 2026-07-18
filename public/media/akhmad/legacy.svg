@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Память и наследие">
+  <defs>
+    <linearGradient id="lg-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a221e"/>
+      <stop offset="100%" stop-color="#0e1210"/>
+    </linearGradient>
+    <radialGradient id="lg-candle" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d6"/>
+      <stop offset="30%" stop-color="#e8b059"/>
+      <stop offset="100%" stop-color="#e8b059" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#lg-bg)"/>
+  <circle cx="400" cy="340" r="180" fill="url(#lg-candle)" opacity="0.35"/>
+  <ellipse cx="400" cy="900" rx="280" ry="60" fill="#000" opacity="0.3"/>
+  <path d="M240 900 C240 680 310 560 400 530 C490 560 560 680 560 900Z" fill="#161b18"/>
+  <circle cx="400" cy="400" r="115" fill="#3a3530"/>
+  <ellipse cx="400" cy="290" rx="125" ry="50" fill="#2a2218"/>
+  <path d="M350 430 Q400 460 450 430" stroke="#2a2620" stroke-width="2" fill="none"/>
+  <ellipse cx="370" cy="395" rx="12" ry="8" fill="#1a1612" opacity="0.4"/>
+  <rect x="392" y="680" width="16" height="120" fill="#b37d38" opacity="0.7"/>
+  <ellipse cx="400" cy="670" rx="20" ry="12" fill="#f0c070" opacity="0.9"/>
+  <ellipse cx="400" cy="665" rx="8" ry="14" fill="#fff4d6" opacity="0.8"/>
+  <text x="400" y="960" text-anchor="middle" fill="#e8b059" font-family="Georgia, serif" font-size="24" font-style="italic" opacity="0.6">Память жива</text>
+</svg>

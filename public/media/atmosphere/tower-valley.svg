@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Вайнахская башня в горной долине">
+  <defs>
+    <linearGradient id="v-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ec4dc"/>
+      <stop offset="100%" stop-color="#ebe6dc"/>
+    </linearGradient>
+    <linearGradient id="v-hill-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5c7a6a"/>
+      <stop offset="100%" stop-color="#24352e"/>
+    </linearGradient>
+    <linearGradient id="v-hill-r" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4b5d3b"/>
+      <stop offset="100%" stop-color="#1b2e1d"/>
+    </linearGradient>
+    <linearGradient id="v-stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9a9288"/>
+      <stop offset="100%" stop-color="#5a554e"/>
+    </linearGradient>
+    <linearGradient id="v-meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6a8a62"/>
+      <stop offset="100%" stop-color="#3d5a4c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#v-sky)"/>
+  <path d="M0 520 L280 360 L520 440 L720 300 L960 380 L1200 280 L1200 800 L0 800Z" fill="url(#v-hill-l)" opacity="0.55"/>
+  <path d="M0 580 L200 480 L480 540 L680 420 L900 500 L1200 440 L1200 800 L0 800Z" fill="url(#v-hill-r)"/>
+  <ellipse cx="600" cy="680" rx="700" ry="120" fill="url(#v-meadow)"/>
+  <g transform="translate(490 180)">
+    <rect x="0" y="140" width="220" height="420" fill="url(#v-stone)"/>
+    <rect x="28" y="170" width="164" height="26" fill="#6a645c"/>
+    <rect x="28" y="220" width="164" height="26" fill="#6a645c"/>
+    <rect x="28" y="270" width="164" height="26" fill="#6a645c"/>
+    <rect x="28" y="320" width="164" height="26" fill="#6a645c"/>
+    <rect x="28" y="370" width="164" height="26" fill="#6a645c"/>
+    <polygon points="110,0 250,140 0,140" fill="#7c766f"/>
+    <rect x="82" y="430" width="56" height="130" fill="#4a4540"/>
+    <rect x="96" y="450" width="28" height="70" fill="#1a1c18" opacity="0.35"/>
+  </g>
+  <path d="M0 700 Q300 660 600 680 T1200 660 L1200 800 L0 800Z" fill="#1b2e1d" opacity="0.25"/>
+</svg>
